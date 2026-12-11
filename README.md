@@ -11,6 +11,11 @@ number. Longtail Sentinel does the opposite — it screens for what can hurt you
 It does **not** predict pumps and makes **no profit promises**. A `WATCH` verdict
 means "passes the risk screen", never "buy this".
 
+**Live demo:** https://silver-wren-74.github.io/longtail-sentinel/
+(static GitHub Pages build in `docs/`, running the same scoring engine in the
+browser over a clearly labelled simulated sample set — **DEMO DATA**, not live
+market data. Live CoinGecko data runs in the Node app with an API key, below.)
+
 ## What it does
 
 - **Screen any Solana mint** — paste a mint address; the agent resolves it via

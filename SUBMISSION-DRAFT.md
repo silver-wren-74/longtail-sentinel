@@ -33,7 +33,8 @@ need. Zero-dependency Node, vanilla JS UI, CoinGecko API as the data
 foundation, with a clearly labelled simulated demo mode when no API key is set.
 
 Repo: https://github.com/silver-wren-74/longtail-sentinel
-Demo: <LIVE DEMO URL — fill after deploy>
+Demo: https://silver-wren-74.github.io/longtail-sentinel/ (static demo mode,
+labelled simulated data; live CoinGecko mode runs with API key — see repo)
 Video: <VIDEO URL — fill after recording>
 
 ## How to demo (for judges / video)
@@ -80,8 +81,10 @@ Repo: https://github.com/silver-wren-74/longtail-sentinel
 
 ## Checklist before submit
 
-- [ ] CoinGecko Analyst API key arrived (email) → set COINGECKO_API_KEY, verify LIVE banner
-- [ ] Deploy live demo (any Node host / static+API), fill demo URL above
+- [x] Deploy live demo — GitHub Pages static demo mode:
+      https://silver-wren-74.github.io/longtail-sentinel/ (labelled DEMO DATA)
+- [ ] CoinGecko Analyst API key arrived (email, ~14 Dec) → set COINGECKO_API_KEY,
+      verify LIVE banner + real-mint lookup; optionally redeploy live mode
 - [ ] Record 3–5 min video, fill video URL above
 - [ ] Post build-in-public tweet, keep the link
 - [ ] Submit once on Superteam before 16 Dec 2026 06:59 WIB (costs 1 credit)

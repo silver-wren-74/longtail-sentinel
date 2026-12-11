@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Longtail Sentinel — Solana long-tail risk agent (demo)</title>
+<link rel="stylesheet" href="style.css"></head>
+<body>
+<header>
+  <h1>🛡️ Longtail Sentinel</h1>
+  <p>An AI risk-screening agent for long-tail Solana tokens, powered by CoinGecko data.
+     It does not predict pumps. It tells you what can hurt you before you ape.</p>
+  <p id="mode" class="mode demo">○ DEMO DATA — simulated sample set, not live market data.
+     The full app switches to live CoinGecko API data when a CoinGecko Analyst key is set
+     (see the <a href="https://github.com/silver-wren-74/longtail-sentinel">repo</a>).</p>
+</header>
+
+<section class="lookup">
+  <h2>Screen a sample Solana mint</h2>
+  <div class="row">
+    <input id="mint" placeholder="Paste a sample mint, symbol, or name (e.g. PUMPX)…" size="48">
+    <button id="go">Run agent</button>
+  </div>
+  <p class="links">Try:
+    <a href="#" data-try="STEADY">STEADY</a> ·
+    <a href="#" data-try="PUMPX">PUMPX</a> ·
+    <a href="#" data-try="GHOST">GHOST</a> ·
+    <a href="#" data-try="WASH">WASH</a>
+    <small>(demo lookup covers the sample set; live mint lookup runs in the full app with a CoinGecko key)</small></p>
+  <div id="trace" class="trace" hidden></div>
+  <div id="result"></div>
+</section>
+
+<section>
+  <h2>Long-tail sample universe, ranked by risk score</h2>
+  <div id="grid" class="grid">Loading…</div>
+</section>
+
+<footer>
+  <p>Risk screening only — not financial advice, no profit promises.
+     <strong>DEMO DATA:</strong> every figure on this page is simulated and labelled as such.
+     Live mode uses the CoinGecko API (markets + GeckoTerminal on-chain) as its data foundation.</p>
+</footer>
+<script src="scoring.js"></script>
+<script src="app.js"></script>
+</body></html>
