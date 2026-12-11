@@ -1,0 +1,3 @@
+{"name":"longtail-sentinel","version":"1.0.0","type":"module","private":true,
+ "description":"AI risk-screening agent for long-tail Solana tokens, powered by CoinGecko data",
+ "scripts":{"start":"node server.js","test":"node test/scoring.test.js"}}

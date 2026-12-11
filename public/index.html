@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Longtail Sentinel — Solana long-tail risk agent</title>
+<link rel="stylesheet" href="style.css"></head>
+<body>
+<header>
+  <h1>🛡️ Longtail Sentinel</h1>
+  <p>An AI risk-screening agent for long-tail Solana tokens, powered by CoinGecko data.
+     It does not predict pumps. It tells you what can hurt you before you ape.</p>
+  <p id="mode" class="mode"></p>
+</header>
+
+<section class="lookup">
+  <h2>Screen any Solana mint</h2>
+  <div class="row">
+    <input id="mint" placeholder="Paste a Solana mint address…" size="48">
+    <button id="go">Run agent</button>
+  </div>
+  <div id="trace" class="trace" hidden></div>
+  <div id="result"></div>
+</section>
+
+<section>
+  <h2>Long-tail universe, ranked by risk score</h2>
+  <div id="grid" class="grid">Loading…</div>
+</section>
+
+<footer>
+  <p>Risk screening only — not financial advice, no profit promises.
+     Data: CoinGecko API (live when <code>COINGECKO_API_KEY</code> is set; otherwise a clearly labelled simulated sample set).</p>
+</footer>
+<script src="app.js"></script>
+</body></html>
